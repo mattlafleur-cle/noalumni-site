@@ -31,4 +31,4 @@ Instructions for Claude sessions working on this repository. Owner: Matt LaFleur
 ## Style
 - Plain, warm, direct English. Lead with the point. Short paragraphs.
 - No emojis, no hype, no em or en dashes.
-- When reporting back to Matt: answer first, then specifics, and end with "Confidence: X%."
+- Respond to Matt as succinctly as possible: answer first, only the specifics he needs, no filler. End with "Confidence: X%."
