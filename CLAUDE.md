@@ -1,6 +1,6 @@
 # CLAUDE.md: noalumni.com
 
-Instructions for Claude sessions working on this repository. Owner: Matt LaFleur (No Alumni co-founder). Last updated November 28, 2026.
+Instructions for Claude sessions working on this repository. Owner: Matt LaFleur (No Alumni co-founder). Last updated November 30, 2026.
 
 ## Hard rules (never break without Matt's explicit, current instruction)
 
@@ -13,6 +13,7 @@ Instructions for Claude sessions working on this repository. Owner: Matt LaFleur
 7. **Do not invent facts, stats, credentials, testimonials, or clients.** Verify, or ask Matt.
 8. **Keep client engagements separate.** Do not bring confidential client information (for example, from ThirdRockMD, JMA, or PPA engagements) into this site.
 9. **Do not send, post, or share anything outside the repo** (emails, forms, social) without Matt's approval of the final content and recipients.
+10. **Every page must work and look polished on phones, tablets, and desktop browsers.** Before publishing any change, check affected pages at 390px (phone), 820px (tablet), and 1440px (desktop): no sideways scrolling, nothing clipped or overlapping, tap targets usable. Run `node scripts/responsive-audit.mjs` (needs the preview server running) to check every page at once.
 
 ## Team facts
 - Co-founders of No Alumni: Greg Snyder (CEO and Facilitation Master), Matt LaFleur (Chief Integrator and Absolute Financial Clarity), Dave Hall (Director of Design & Artistry).
