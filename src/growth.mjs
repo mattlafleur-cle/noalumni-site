@@ -768,3 +768,130 @@ ${faqSection(MAPLE_FAQ, 'Questions about the partnership')}
 `,
   };
 };
+
+// Working Genius page for No Alumni and Maple Creek Advisors together (Matt, 2026-12-01). Draft: unlinked from the menu.
+// Every claim comes from facts already on this site (reviews.mjs, survey stats, /maple-creek/, /working-genius/).
+const MAPLE_WG_FAQ = [
+  ['Who delivers Working Genius for No Alumni and Maple Creek Advisors?', 'The same crew: Greg Snyder, Matt LaFleur, and Josh Muller. Greg, a Certified Working Genius Facilitator, leads the Working Genius work for both companies.'],
+  ['What is the difference between a No Alumni session and a Maple Creek Advisors engagement?', 'No Alumni brings Working Genius to keynotes, workshops, and team sessions for associations, companies, and schools. Maple Creek Advisors builds it into ongoing coaching and advisory work with owner-led businesses, so the team map shapes roles, hiring, and how the leadership team runs.'],
+  ['What does a Working Genius engagement include?', 'Every engagement is custom. Most include a planning conversation, the Working Genius assessment and individual reports for each participant, a team map, a facilitated session, and a follow-up so the changes hold.'],
+  ['How have participants rated the sessions?', `In anonymous surveys from our two most recent events, ${surveyStats.pctFive} percent of participants rated their session 5 out of 5 for usefulness, the average was ${surveyStats.average} out of 5, and every rating was a 4 or 5.`],
+];
+const MAPLE_WG_TRAIL = [
+  ['2023', 'No Alumni is established', 'A Northeast Ohio company and movement built on respect for every path to success.'],
+  ['2025', 'Teams start hiring with Working Genius', 'Clients use their team maps to see what kind of person their team is missing before they hire.'],
+  ['Late 2025', 'Construction crews, office teams, and families', 'Working Genius training spreads from job sites to front offices, community groups, and families.'],
+  ['December 2025', 'New Game Old Game podcast launches', 'Matt and Greg take the conversation about capability, careers, and culture to a wider audience.'],
+  ['Early 2026', 'Team coaching and burnout prevention', 'Leaders use Working Genius to rebalance roles, coach teams, and keep good people from burning out.'],
+  ['2026', 'Keynotes and team workshops', 'A Working Genius keynote at the Private Physicians Alliance 2026 Annual Meeting, and team workshops for organizations such as Jose Medina &amp; Associates.'],
+  ['Today', 'Two rooms, one crew', 'No Alumni and Maple Creek Advisors bring Working Genius to events, teams, and owner-led businesses, and stay with them after the session.'],
+];
+export const mapleWgPage = (site, link, team) => {
+  const base = site.canonicalDomain || '';
+  const people = ['greg-snyder', 'matt-lafleur', 'josh-muller'].map((id) => team.find((p) => p.id === id)).filter(Boolean);
+  const quotes = [reviewQuote(byTitle('The 6 Types of Working Genius training')), reviewQuote(byTitle('No Alumni & 6 Working Geniuses')), quoteCard(featuredQuotes[0]), quoteCard(featuredQuotes[2])];
+  return {
+    key: 'maple-creek-working-genius',
+    crumb: 'Working Genius with No Alumni and Maple Creek Advisors',
+    faq: MAPLE_WG_FAQ,
+    path: '/maple-creek/working-genius/',
+    title: 'Working Genius Facilitation and Training: No Alumni and Maple Creek Advisors | No Alumni',
+    description: 'The 6 Types of Working Genius, facilitated by No Alumni and Maple Creek Advisors: keynotes, team workshops, team maps, and coaching that turns results into real change.',
+    schema: [{ '@type': 'Service', '@id': `${base}/maple-creek/working-genius/#service`, name: 'The 6 Types of Working Genius facilitation and training', serviceType: 'Team development', description: 'Working Genius assessments, team maps, keynotes, workshops, and leadership team sessions delivered by No Alumni and Maple Creek Advisors.', provider: [{ '@id': `${base}/#organization` }, { '@id': `${base}/maple-creek/#maple-creek-advisors` }], url: `${base}/maple-creek/working-genius/` }],
+    body: `
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">No Alumni + Maple Creek Advisors</p>
+      <h1>The 6 Types of Working Genius, facilitated by people who run businesses too.</h1>
+      <p class="lead">No Alumni and Maple Creek Advisors are two rooms led by the same crew: Greg Snyder, Matt LaFleur, and Josh Muller. Together we help teams discover the work that gives them energy, then build the roles, hiring, and habits that make it stick.</p>
+      <div class="btn-row">
+        <a class="btn btn-fill" href="${site.booking.call}" rel="noopener">Talk with us</a>
+        <a class="btn btn-outline" href="#experience">See our experience</a>
+      </div>
+    </div>
+    <div>
+      <div class="collab-logos" aria-label="No Alumni and Maple Creek Advisors">
+        <img src="${link('/assets/brand/badge.webp')}" width="240" height="240" alt="No Alumni badge, established 2023">
+        <span class="collab-plus" aria-hidden="true">+</span>
+        <img src="${link('/assets/partners/maple-creek-advisors-badge.webp')}" width="600" height="600" alt="Maple Creek Advisors logo">
+      </div>
+      <figure class="cert-badge cert-badge-sm wg-cert"><img src="${link('/assets/brand/working-genius-certified.webp')}" width="400" height="400" alt="The 6 Types of Working Genius Certified badge"><figcaption>Certified and licensed to facilitate The 6 Types of Working Genius</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap">
+    <p class="eyebrow">Our Working Genius expertise</p>
+    <h2>From one keynote to a leadership team that runs differently</h2>
+    <div class="grid grid-3">
+      <div class="card"><h3>Keynotes</h3><p>Interactive Working Genius keynotes for associations and conferences, with assessments, personal results, and follow-up resources for attendees.</p></div>
+      <div class="card"><h3>Team workshops</h3><p>Hands-on sessions where your team reads its team map together, sees where work stalls, and agrees on practical changes.</p></div>
+      <div class="card"><h3>Team maps</h3><p>A clear picture of the team's geniuses and frustrations, so you know who should own what and which kinds of work are missing.</p></div>
+      <div class="card"><h3>Leadership team sessions</h3><p>Working sessions with owners and leaders on roles, delegation, decision rights, and the next quarter's priorities.</p></div>
+      <div class="card"><h3>Coaching that keeps it going</h3><p>Through Maple Creek Advisors, Working Genius becomes part of ongoing business coaching, so the results shape hiring and roles for months, not days.</p></div>
+      <div class="card"><h3>People and numbers together</h3><p>A fractional CFO and a business coach in the room means team changes connect to cash flow, margins, and capacity.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">The framework</p>
+    <h2>Six types of work. Everyone has two that give them energy.</h2>
+    <ul class="types">
+      ${TYPES.map((t) => `<li><a class="type-link" href="${link(`/working-genius/${t.slug}/`)}"><b><span class="letter" aria-hidden="true">${t.letter}</span>${t.name}</b><span class="def">${t.short}</span></a></li>`).join('\n      ')}
+    </ul>
+    <p class="muted grid-gap">Want to see your own team first? <a href="${link('/team-map/')}">Build a free team map</a>.</p>
+  </div>
+</section>
+<section class="section section-alt" id="experience">
+  <div class="wrap">
+    <p class="eyebrow">Our trail</p>
+    <h2>How the experience has built up</h2>
+    <ol class="trail">
+      ${MAPLE_WG_TRAIL.map(([when, what, detail]) => `<li><span class="trail-when">${when}</span><h3>${what}</h3><p>${detail}</p></li>`).join('\n      ')}
+    </ol>
+  </div>
+</section>
+<section class="section-tight" aria-labelledby="mwg-clients-h"><div class="wrap"><h2 class="eyebrow center" id="mwg-clients-h">Organizations we have worked with</h2>${logoWall(link)}</div></section>
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">Straight from the room</p>
+    <h2>What participants told us afterward</h2>
+    <ul class="stats">
+      <li><strong>${surveyStats.pctFive}%</strong><span>rated their session 5 out of 5 for usefulness</span></li>
+      <li><strong>${surveyStats.average} / 5</strong><span>average usefulness rating</span></li>
+      <li><strong>${trustpilot.score}</strong><span>out of 5 on Trustpilot from ${trustpilot.count} reviews</span></li>
+    </ul>
+    <div class="featured">
+      ${quotes.join('\n      ')}
+    </div>
+    <p class="muted small-note">Survey figures and quotes come from anonymous post-session surveys at our two most recent events (${surveyStats.asOf}). <a href="${link('/our-work/')}">See all reviews and results</a>.</p>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap">
+    <p class="eyebrow">Who you will work with</p>
+    <h2>Same faces, multiple solutions</h2>
+    <div class="collab-people">
+      ${people.map((p) => `<div class="person"><img class="avatar" src="${link(p.photo)}" alt="${esc(p.name)}" width="120" height="120" loading="lazy"><h3>${esc(p.name)}</h3><dl class="hats"><dt>No Alumni</dt><dd>${MCA.naFounders.includes(p.id) ? '<span class="cofounder">Co-founder</span>' : ''}${esc(p.title)}</dd><dt>Maple Creek Advisors</dt><dd>${MCA.mcaFounders.includes(p.id) ? '<span class="cofounder">Co-founder</span>' : ''}${esc(MCA.roles[p.id])}</dd></dl></div>`).join('\n      ')}
+    </div>
+  </div>
+</section>
+${faqSection(MAPLE_WG_FAQ, 'Working Genius questions')}
+<section class="section-tight">
+  <div class="wrap">
+    <div class="band">
+      <h2>Bring Working Genius to your team.</h2>
+      <p class="lead">Tell us about your team and what you want to change. We will suggest the right starting point, from a single session to ongoing coaching.</p>
+      <div class="btn-row">
+        <a class="btn btn-fill" href="${site.booking.call}" rel="noopener">Schedule a call with No Alumni</a>
+        <a class="btn btn-outline" href="${MCA.booking}" rel="noopener">Schedule with Maple Creek Advisors</a>
+      </div>
+      ${noSlot(site)}
+    </div>
+  </div>
+</section>
+`,
+  };
+};
