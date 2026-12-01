@@ -14,7 +14,7 @@ async function pages(dir, rel = '/') {
   }
   return out;
 }
-const skip = /^\/(jma|JMA|ppa|PPA|commodore|podcast|newgameoldgame|book-online|copy-of-view-merch|individual-?join|business-?join|employer-?join|individualjoin|businessjoin|employerjoin)\/$/;
+const skip = /^\/(jma|JMA|ppa|PPA|commodore|commodore-2027|podcast|newgameoldgame|book-online|copy-of-view-merch|individual-?join|business-?join|employer-?join|individualjoin|businessjoin|employerjoin)\/$/;
 const list = (await pages(dist)).filter((p) => !skip.test(p));
 const b = await chromium.launch(); let problems = 0;
 for (const [w, label] of [[390, 'phone'], [820, 'tablet'], [1440, 'desktop']]) {
