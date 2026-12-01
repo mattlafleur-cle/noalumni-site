@@ -640,7 +640,7 @@ const MCA = {
   // Co-founders (Matt, 2026-11-15/18): No Alumni = Greg, Matt, and Dave Hall; Maple Creek Advisors = Josh and Matt.
   naFounders: ['greg-snyder', 'matt-lafleur'],
   mcaFounders: ['josh-muller', 'matt-lafleur'],
-  roles: { 'greg-snyder': 'Chief Culture and Team-Building Engineer', 'matt-lafleur': 'Fractional CFO and leadership coach for entrepreneurs', 'josh-muller': 'Coaching, leadership, and vision' },
+  roles: { 'greg-snyder': 'Chief Culture and Team-Building Engineer', 'matt-lafleur': 'Chief Integrator. Fractional CFO and leadership coach for entrepreneurs.', 'josh-muller': 'Coaching, leadership, and vision' },
 };
 const MAPLE_FAQ = [
   ['Are No Alumni and Maple Creek Advisors the same company?', 'They are two separate rooms, led by the same crew: Greg Snyder, Matt LaFleur, and Josh Muller. No Alumni focuses on culture, careers, and The 6 Types of Working Genius for teams, schools, and events. Maple Creek Advisors focuses on business coaching, fractional CFO services, and advisory work for owner-led businesses.'],
