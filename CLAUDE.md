@@ -9,7 +9,7 @@ Instructions for Claude sessions working on this repository. Owner: Matt LaFleur
 3. **No em dashes or en dashes** anywhere in copy, headings, alt text, or files. The check blocks them.
 4. **No CPA-firm disclaimer language** ("registered CPA firm," "attest services") on this site. The check blocks it.
 5. **Survey quotes are anonymous.** Never publish participant names or emails. Organizations are named only when Matt supplied their logos.
-6. **Client logos and photos only with permission** (confirmed so far: the 11 logos in `src/reviews.mjs`, including Rush).
+6. **Client logos and photos only with permission** (confirmed so far: the 13 logos in `src/reviews.mjs`, including Rush, Pillar To Post, and Front Line Inspection Services).
 7. **Do not invent facts, stats, credentials, testimonials, or clients.** Verify, or ask Matt.
 8. **Keep client engagements separate.** Do not bring confidential client information (for example, from ThirdRockMD, JMA, or PPA engagements) into this site.
 9. **Do not send, post, or share anything outside the repo** (emails, forms, social) without Matt's approval of the final content and recipients.

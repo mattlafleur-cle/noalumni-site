@@ -169,7 +169,7 @@ const INDUSTRIES = [
     h1: 'Working Genius for crews, contractors, and the trades.',
     lead: 'Built for owners, project managers, office staff, and crews. Plain language, practical examples from the field, and a team map you can use on Monday.',
     why: ['Work stalls between the office, the estimate, and the job site. A team map shows exactly where and who can move it.', 'Good techs and crew leads burn out doing work that drains them. Small changes in who owns what keep them longer.', 'Hiring gets easier when you know which kinds of work your team is missing.', 'It gives the office and the field a shared, judgment-free language for how each person works best.'],
-    logos: ['At Your Service Roofing', 'The Roof Detective', 'Lifestyle Landscaping', 'Rush Enterprises', 'Rush Truck Centers'],
+    logos: ['At Your Service Roofing', 'The Roof Detective', 'Lifestyle Landscaping', 'Rush Enterprises', 'Rush Truck Centers', 'Pillar To Post Home Inspectors', 'Front Line Inspection Services'],
     reviewTitles: ['As a small construction company', 'Amazing Training', 'The Best To Do It'],
     faq: [
       ['Does Working Genius work for construction crews and field teams?', 'Yes. The six types describe kinds of work every crew does, from spotting problems and designing fixes to rallying people and finishing the punch list. We use examples from the field, not the boardroom.'],
@@ -204,7 +204,7 @@ const INDUSTRIES = [
     h1: 'Working Genius for real estate teams.',
     lead: 'For team leaders, agents, ISAs, and operations staff who want leads, listings, and follow-up to stop falling through the cracks.',
     why: ['Leads and listings stall at predictable handoffs. A team map shows which kinds of work are missing.', 'Top producers burn out when they are stuck in work that drains them. Rebalancing roles keeps them producing.', 'Team leaders learn who should own new ideas, who should rally the team, and who should finish.', 'It gives agents and staff a shared language for better meetings and follow-up.'],
-    logos: ['Jose Medina & Associates'],
+    logos: ['Jose Medina & Associates', 'Pillar To Post Home Inspectors', 'Front Line Inspection Services'],
     quotes: [1, 2, 3],
     stat: true,
     faq: [

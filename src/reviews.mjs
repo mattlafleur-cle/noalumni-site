@@ -126,6 +126,8 @@ export const clients = [
   { name: 'FIVE39', logo: '/assets/clients/five39.webp', tile: 'five39' },
   { name: 'RELAM, Railway Equipment Leasing and Maintenance', logo: '/assets/clients/relam.webp', tile: 'relam' },
   { name: 'Lifestyle Landscaping', logo: '/assets/clients/lifestyle-landscaping.webp' },
+  { name: 'Pillar To Post Home Inspectors', logo: '/assets/clients/pillar-to-post.webp' },
+  { name: 'Front Line Inspection Services', logo: '/assets/clients/front-line-inspection.webp' },
 ];
 
 // Post-session survey comments (Google Forms, November 2026). Individuals stay anonymous: no names or emails.
