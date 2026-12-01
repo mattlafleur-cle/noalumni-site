@@ -640,7 +640,7 @@ const MCA = {
   // Co-founders (Matt, 2026-11-15/18): No Alumni = Greg, Matt, and Dave Hall; Maple Creek Advisors = Josh and Matt.
   naFounders: ['greg-snyder', 'matt-lafleur'],
   mcaFounders: ['josh-muller', 'matt-lafleur'],
-  roles: { 'greg-snyder': 'Chief Culture and Team-Building Engineer', 'matt-lafleur': 'Financial clarity, strategy, and operations', 'josh-muller': 'Coaching, leadership, and vision' },
+  roles: { 'greg-snyder': 'Chief Culture and Team-Building Engineer', 'matt-lafleur': 'Fractional CFO and leadership coach for entrepreneurs', 'josh-muller': 'Coaching, leadership, and vision' },
 };
 const MAPLE_FAQ = [
   ['Are No Alumni and Maple Creek Advisors the same company?', 'They are two separate rooms, led by the same crew: Greg Snyder, Matt LaFleur, and Josh Muller. No Alumni focuses on culture, careers, and The 6 Types of Working Genius for teams, schools, and events. Maple Creek Advisors focuses on business coaching, fractional CFO services, and advisory work for owner-led businesses.'],
@@ -727,7 +727,7 @@ export const mapleCreekPage = (site, link, team) => {
     <h2>Why it works better together</h2>
     <div class="grid grid-3">
       <div class="card"><h3>People and numbers in one room</h3><p>Culture problems show up on the financial statements, and financial pressure shows up in the culture. Across the two rooms, one crew can see both and connect them.</p></div>
-      <div class="card"><h3>Working Genius at every level</h3><p>Greg Snyder, a Certified Working Genius Facilitator, leads the work for both: a keynote for a whole association through No Alumni, or a leadership team working session inside a Maple Creek engagement.</p></div>
+      <div class="card"><h3>Working Genius at every level</h3><p>Greg Snyder, a Certified Working Genius Facilitator, leads the work for both: a keynote for a whole association through No Alumni, or a leadership team working session inside a Maple Creek engagement. <a href="${link('/maple-creek/working-genius/')}">How we deliver Working Genius together</a>.</p></div>
       <div class="card"><h3>Built by people who have done the work</h3><p>Josh built and sold a construction company. Matt is a CPA and fractional CFO. Greg has spent more than 30 years in entrepreneurship, sales, marketing, and leadership. Both rooms rest on that experience.</p></div>
     </div>
   </div>
@@ -772,7 +772,8 @@ ${faqSection(MAPLE_FAQ, 'Questions about the partnership')}
 // Working Genius page for No Alumni and Maple Creek Advisors together (Matt, 2026-12-01). Draft: unlinked from the menu.
 // Every claim comes from facts already on this site (reviews.mjs, survey stats, /maple-creek/, /working-genius/).
 const MAPLE_WG_FAQ = [
-  ['Who delivers Working Genius for No Alumni and Maple Creek Advisors?', 'The same crew: Greg Snyder, Matt LaFleur, and Josh Muller. Greg, a Certified Working Genius Facilitator, leads the Working Genius work for both companies.'],
+  ['Who delivers Working Genius for No Alumni and Maple Creek Advisors?', 'The same crew: Greg Snyder, Matt LaFleur, and Josh Muller. Greg is a Certified Working Genius Facilitator and leads the Working Genius work for both companies. Matt is extensively trained in Working Genius and has facilitated it with many teams, and Josh brings it into his coaching with business owners.'],
+  ['Can you train our own people to use Working Genius?', 'Yes. Beyond facilitating sessions, we train leaders and team members to use Working Genius on their own: reading results, using the team map in meetings and hiring, and keeping the language alive after we leave.'],
   ['What is the difference between a No Alumni session and a Maple Creek Advisors engagement?', 'No Alumni brings Working Genius to keynotes, workshops, and team sessions for associations, companies, and schools. Maple Creek Advisors builds it into ongoing coaching and advisory work with owner-led businesses, so the team map shapes roles, hiring, and how the leadership team runs.'],
   ['What does a Working Genius engagement include?', 'Every engagement is custom. Most include a planning conversation, the Working Genius assessment and individual reports for each participant, a team map, a facilitated session, and a follow-up so the changes hold.'],
   ['How have participants rated the sessions?', `In anonymous surveys from our two most recent events, ${surveyStats.pctFive} percent of participants rated their session 5 out of 5 for usefulness, the average was ${surveyStats.average} out of 5, and every rating was a 4 or 5.`],
@@ -780,6 +781,7 @@ const MAPLE_WG_FAQ = [
 const MAPLE_WG_TRAIL = [
   ['2023', 'No Alumni is established', 'A Northeast Ohio company and movement built on respect for every path to success.'],
   ['2025', 'Teams start hiring with Working Genius', 'Clients use their team maps to see what kind of person their team is missing before they hire.'],
+  ['July 2025', 'Working Genius with Rush Enterprises', 'Bringing Working Genius to Rush Enterprises, the largest network of commercial vehicle dealerships in North America.'],
   ['Late 2025', 'Construction crews, office teams, and families', 'Working Genius training spreads from job sites to front offices, community groups, and families.'],
   ['December 2025', 'New Game Old Game podcast launches', 'Matt and Greg take the conversation about capability, careers, and culture to a wider audience.'],
   ['Early 2026', 'Team coaching and burnout prevention', 'Leaders use Working Genius to rebalance roles, coach teams, and keep good people from burning out.'],
@@ -804,13 +806,13 @@ export const mapleWgPage = (site, link, team) => {
     <div>
       <p class="eyebrow">No Alumni + Maple Creek Advisors</p>
       <h1>The 6 Types of Working Genius, facilitated by people who run businesses too.</h1>
-      <p class="lead">No Alumni and Maple Creek Advisors are two rooms led by the same crew: Greg Snyder, Matt LaFleur, and Josh Muller. Together we help teams discover the work that gives them energy, then build the roles, hiring, and habits that make it stick.</p>
+      <p class="lead">No Alumni and Maple Creek Advisors are two rooms led by the same crew: Greg Snyder, a Certified Working Genius Facilitator, Matt LaFleur, and Josh Muller. Together we facilitate, train, and coach teams so they discover the work that gives them energy and build the roles, hiring, and habits that make it stick.</p>
       <div class="btn-row">
         <a class="btn btn-fill" href="${site.booking.call}" rel="noopener">Talk with us</a>
         <a class="btn btn-outline" href="#experience">See our experience</a>
       </div>
     </div>
-    <div>
+    <div class="mwg-art">
       <div class="collab-logos" aria-label="No Alumni and Maple Creek Advisors">
         <img src="${link('/assets/brand/badge.webp')}" width="240" height="240" alt="No Alumni badge, established 2023">
         <span class="collab-plus" aria-hidden="true">+</span>
@@ -823,11 +825,11 @@ export const mapleWgPage = (site, link, team) => {
 <section class="section section-alt">
   <div class="wrap">
     <p class="eyebrow">Our Working Genius expertise</p>
-    <h2>From one keynote to a leadership team that runs differently</h2>
+    <h2>Facilitation and training, from one keynote to a leadership team that runs differently</h2>
     <div class="grid grid-3">
       <div class="card"><h3>Keynotes</h3><p>Interactive Working Genius keynotes for associations and conferences, with assessments, personal results, and follow-up resources for attendees.</p></div>
-      <div class="card"><h3>Team workshops</h3><p>Hands-on sessions where your team reads its team map together, sees where work stalls, and agrees on practical changes.</p></div>
-      <div class="card"><h3>Team maps</h3><p>A clear picture of the team's geniuses and frustrations, so you know who should own what and which kinds of work are missing.</p></div>
+      <div class="card"><h3>Team workshops and team maps</h3><p>Hands-on sessions where your team reads its team map together, sees its geniuses and frustrations, finds where work stalls, and agrees on practical changes.</p></div>
+      <div class="card"><h3>Training your people</h3><p>Training for leaders and team members so they can use Working Genius on their own, in meetings, hiring, and everyday handoffs, long after the session ends.</p></div>
       <div class="card"><h3>Leadership team sessions</h3><p>Working sessions with owners and leaders on roles, delegation, decision rights, and the next quarter's priorities.</p></div>
       <div class="card"><h3>Coaching that keeps it going</h3><p>Through Maple Creek Advisors, Working Genius becomes part of ongoing business coaching, so the results shape hiring and roles for months, not days.</p></div>
       <div class="card"><h3>People and numbers together</h3><p>A fractional CFO and a business coach in the room means team changes connect to cash flow, margins, and capacity.</p></div>

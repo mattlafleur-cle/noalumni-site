@@ -215,6 +215,7 @@ ${body}
       <ul class="plain">
         <li><a href="${link('/what-we-offer/')}">What we offer</a></li>
         <li><a href="${link('/working-genius/')}">The 6 Types of Working Genius</a></li>
+        <li><a href="${link('/maple-creek/working-genius/')}">Working Genius with Maple Creek Advisors</a></li>
         <li><a href="${link('/our-work/')}">Our work and client reviews</a></li>
         <li><a href="${link('/drag-calculator/')}">Turnover Drag Calculator</a></li>
         <li><a href="${link('/team-map/')}">Free team map builder</a></li>

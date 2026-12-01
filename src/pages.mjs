@@ -315,7 +315,8 @@ ${ctaBand(site, link, 'Not sure where to start?', 'Tell us about your team in a 
       <a class="btn btn-fill" href="${link('/team-map/')}">Build your free team map</a>
       <a class="btn btn-outline" href="${link('/speaking/')}">Bring Working Genius to your group</a>
     </div>
-    <p class="muted grid-gap">Working Genius for ${INDUSTRIES.map((i) => `<a href="${link(`/working-genius/${i.slug}/`)}">${i.crumb.toLowerCase()}</a>`).join(', ')}.</p>
+    <p class="muted grid-gap"><a href="${link('/maple-creek/working-genius/')}">Working Genius facilitation and training with No Alumni and Maple Creek Advisors</a>.</p>
+    <p class="muted">Working Genius for ${INDUSTRIES.map((i) => `<a href="${link(`/working-genius/${i.slug}/`)}">${i.crumb.toLowerCase()}</a>`).join(', ')}.</p>
   </div>
 </section>
 <section class="section">
