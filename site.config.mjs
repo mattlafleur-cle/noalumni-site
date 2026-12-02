@@ -78,6 +78,7 @@ export default {
     { from: 'PPA', to: 'https://results.noalumni.com/ppa/start' },
     { from: 'commodore', to: 'https://results.noalumni.com/commodore/' },
     { from: 'commodore-2027', to: 'https://results.noalumni.com/commodore-2027/' },
+    { from: 'bni-leaders', to: 'https://results.noalumni.com/bni-leaders/' },
     { from: 'podcast', to: '/new-game-old-game/' },
     { from: 'newgameoldgame', to: '/new-game-old-game/' },
     { from: 'book-online', to: 'https://fantastical.app/mattlafleur/no-alumni-intro' },
