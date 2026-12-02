@@ -78,7 +78,7 @@ export default {
     { from: 'PPA', to: 'https://results.noalumni.com/ppa/start' },
     { from: 'commodore', to: 'https://results.noalumni.com/commodore/' },
     { from: 'commodore-2027', to: 'https://results.noalumni.com/commodore-2027/', title: 'Working Genius Partnership | Commodore x No Alumni', description: 'Building on the Aruba session: Working Genius for Commodore\'s whole team, in three 12-month investment options.' },
-    { from: 'bni-leaders', to: 'https://results.noalumni.com/bni-leaders/', title: 'Working Genius for BNI Leaders | No Alumni', description: 'A three-hour Working Genius session for BNI area leaders from Kentucky, Ohio, and Indiana on January 22, 2027.' },
+    { from: 'bni-leaders', to: 'https://results.noalumni.com/bni-leaders/', title: 'Working Genius for BNI Leaders | No Alumni and Maple Creek Advisors', description: 'A three-hour Working Genius session for BNI area leaders from Kentucky, Ohio, and Indiana on January 22, 2027, from No Alumni and Maple Creek Advisors.' },
     { from: 'podcast', to: '/new-game-old-game/' },
     { from: 'newgameoldgame', to: '/new-game-old-game/' },
     { from: 'book-online', to: 'https://fantastical.app/mattlafleur/no-alumni-intro' },
