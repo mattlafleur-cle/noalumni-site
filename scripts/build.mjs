@@ -42,8 +42,17 @@ for (const r of site.redirects) {
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Redirecting</title>
-<meta name="robots" content="noindex, nofollow">
+<title>${esc(r.title || 'Redirecting')}</title>
+<meta name="robots" content="noindex, nofollow">${r.title ? `
+<meta name="description" content="${esc(r.description || r.title)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="No Alumni">
+<meta property="og:title" content="${esc(r.title)}">
+<meta property="og:description" content="${esc(r.description || r.title)}">
+<meta property="og:image" content="${esc((site.canonicalDomain || '') + '/assets/og-image.jpg')}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">` : ''}
 <meta name="na-redirect" content="${esc(to)}">
 <meta http-equiv="refresh" content="0; url=${esc(to)}">
 <link rel="canonical" href="${esc(to)}">
