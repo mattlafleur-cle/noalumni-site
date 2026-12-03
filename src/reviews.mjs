@@ -154,6 +154,8 @@ export const featuredQuotes = [
   { text: 'I love working genius and have followed it for years. I would love for us to actually get the team working in their geniuses more, more deliberate on leadership part.', who: jma },
   { text: 'Think about people’s geniuses when deciding who to include in a specific meeting.', who: jma },
   { text: 'I want to go out of the “ordinary” and become stronger in my weaker areas', who: jma },
+  { text: 'The change would be mindset. I must embrace my genius with courage and unapologetically.', who: jma },
+  { text: 'This was a fascinating experience! Superb job.', who: jma },
 ];
 export const surveyQuotes = [
   { text: 'We would like our whole team to take the assessment.', who: ppa },
