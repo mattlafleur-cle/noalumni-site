@@ -134,16 +134,17 @@ export const clients = [
 // Organizations are named with Matt's OK (he supplied their logos for this page, 2026-11-13).
 // "featured" are the four Matt chose in "Real_participant_quotes.docx" (spelling lightly corrected there).
 // The rest are word for word from the response sheets; excerpts only drop text from the end of an answer.
-// Two most recent events only (JMA team workshop, 13 responses; PPA keynote, 7 responses).
+// Two most recent events only (JMA team workshop, 16 responses; PPA keynote, 7 responses).
 // A snapshot, not a measure of total reach: present as percentages and "our two most recent events".
 export const surveyStats = {
-  responses: 20,
-  fives: 18,
-  fours: 2,
+  responses: 23,
+  fives: 20,
+  fours: 3,
   average: '4.9',
-  lengthRight: 17,
+  lengthRight: 20,
   wantedMore: 2,
-  pctFive: 90,
+  pctFive: 87,
+  pctFiveLabel: 'Nearly 90%', // 20 of 23 (87%). Matt, 2026-12-03: say "nearly 90%", never a flat 90%.
   asOf: 'November 2026',
 };
 
