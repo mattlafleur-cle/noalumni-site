@@ -603,3 +603,6 @@ select { font: inherit; }
   .ow-page .qa summary { text-align: left; }
   .ow-page .qa-a { text-align: left; }
 }
+/* /onward as one collaboration (Matt, 2026-12-15): every stage carries both brand colors. */
+.ow-stage .ow-owner { color: var(--cream); }
+.ow-items li::before { background: linear-gradient(90deg, var(--orange) 50%, #f0b323 50%); }
