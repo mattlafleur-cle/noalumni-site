@@ -5,33 +5,33 @@
 import { esc, noSlot, faqSection } from './layout.mjs';
 import { surveyStats, featuredQuotes, surveyQuotes } from './reviews.mjs';
 
-// The journey. Stage owners per Matt (2026-12-15): No Alumni leads Understand and Apply, Maple Creek Advisors
-// leads Embed and Sustain, both lead the Time-Rich Company. Offerings are the follow-on menu from the
-// workshop's "Where can you go from here?" slide; Matt is supplying the final three groupings.
+// The journey. Groupings and item names from Matt's "Where can you go from here?" slides (2026-12-15):
+// Understand your team, Put Working Genius to work, Shape your company. Owners: No Alumni leads understanding
+// the team, Maple Creek Advisors leads shaping the company, both put it to work. The Time-Rich Company is both.
 const STAGES = [
   {
-    id: 'understand', n: 1, brand: 'na', owner: 'No Alumni', name: 'Understand', here: true,
+    id: 'start', n: 1, brand: 'both', owner: 'Your first session', name: 'You started', here: true,
     line: 'You know your two geniuses, your frustrations, and what your team map shows.',
-    you: 'you took the assessment, sat through a first session, and something clicked.',
+    you: 'you took the assessment, sat through a first session or conversation, and something clicked.',
     items: [],
   },
   {
-    id: 'apply', n: 2, brand: 'na', owner: 'No Alumni', name: 'Apply',
-    line: 'Turn the insight into how your team actually talks, meets, and hands off work.',
+    id: 'understand', n: 2, brand: 'na', owner: 'No Alumni', name: 'Understand your team',
+    line: 'Go past the results and into how each person actually works, and how they affect each other.',
     you: 'everyone loved their results, but Monday looked exactly like last Monday.',
-    items: ['Pre-emptive Humility Deep Dive', 'Craves and Crushes', 'Meetings Redesigned', 'Role Alignment'],
+    items: ['Pre-emptive humility deep dive', 'Craves and crushes', 'Shrinking your canvas', 'Altitude of geniuses', 'Phases of work by genius'],
   },
   {
-    id: 'embed', n: 3, brand: 'mca', owner: 'Maple Creek Advisors', name: 'Embed',
-    line: 'Build it into hiring, roles, workflows, and the way the business runs.',
+    id: 'apply', n: 3, brand: 'both', owner: 'No Alumni + Maple Creek Advisors', name: 'Put Working Genius to work',
+    line: 'Build it into your roles, meetings, workflows, and hiring.',
     you: 'you can see the gaps on the map, and you are about to hire or reorganize anyway.',
-    items: ['Hiring with Confidence', 'Altitude of Genius', 'Shrinking Your Canvas', 'Diagnosing Workflows', 'Organizational Team Mapping'],
+    items: ['Incorporate Working Genius into your collaboration map', 'Apply it to your roles and org chart', 'Meetings redesigned', 'Diagnose workflows and operations', 'Hiring with confidence'],
   },
   {
-    id: 'sustain', n: 4, brand: 'mca', owner: 'Maple Creek Advisors', name: 'Sustain',
-    line: 'Keep it alive across the whole organization, quarter after quarter.',
+    id: 'shape', n: 4, brand: 'mca', owner: 'Maple Creek Advisors', name: 'Shape your company',
+    line: 'Set the direction and the habits that keep the whole organization healthy, quarter after quarter.',
     you: 'you want this to outlast the next busy season, and outlast you being the only one pushing it.',
-    items: ['Productivity = Freedom', 'Organizational Health', { name: 'Becoming a Time-Rich Company', both: true }],
+    items: ['Values, vision, mission', 'Organizational health', 'Productivity and freedom', { name: 'Become a Time-Rich company', both: true, url: 'https://thetimerichcompany.com/' }, { name: 'Learn about and investigate RoundingOS', both: true, url: 'https://roundingos.com/' }],
   },
 ];
 
@@ -100,15 +100,15 @@ export const onwardPage = (site, link) => {
 </section>
 <section class="section" id="path">
   <div class="wrap">
-    <p class="eyebrow">The path</p>
+    <p class="eyebrow">Where can you go from here?</p>
     <h2>From first insight to the way you run</h2>
-    <p class="lead">Four stages. No Alumni leads the first two, Maple Creek Advisors leads the last two, and the same crew walks every step with you.</p>
+    <p class="lead">No Alumni leads understanding your team. Maple Creek Advisors leads shaping your company. Putting Working Genius to work takes both rooms, and the same crew walks every step with you.</p>
     <ol class="ow-path">
       ${STAGES.map((s) => `<li class="ow-stage ow-${s.brand}${s.here ? ' ow-here' : ''}" id="${s.id}">
         <div class="ow-head"><span class="ow-step" aria-hidden="true">${s.n}</span><div><p class="ow-owner">${s.owner}</p><h3>${s.name}</h3></div>${s.here ? '<span class="ow-badge">You are here</span>' : ''}</div>
         <p>${s.line}</p>
         <p class="ow-you"><b>This might be you if</b> ${s.you}</p>
-        ${s.items.length ? `<ul class="ow-items">${s.items.map((it) => typeof it === 'string' ? `<li>${esc(it)}</li>` : `<li class="ow-both">${esc(it.name)}<span>Both</span></li>`).join('')}</ul>` : ''}
+        ${s.items.length ? `<ul class="ow-items">${s.items.map((it) => typeof it === 'string' ? `<li>${esc(it)}</li>` : `<li class="ow-both">${it.url ? `<a href="${it.url}" rel="noopener">${esc(it.name)}</a>` : esc(it.name)}<span>Both</span></li>`).join('')}</ul>` : ''}
       </li>`).join('\n      ')}
     </ol>
     <p class="muted grid-gap">Every engagement is custom. We start where your team is stuck, not at step one of a program.</p>
