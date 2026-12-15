@@ -606,3 +606,23 @@ select { font: inherit; }
 /* /onward as one collaboration (Matt, 2026-12-15): every stage carries both brand colors. */
 .ow-stage .ow-owner { color: var(--cream); }
 .ow-items li::before { background: linear-gradient(90deg, var(--orange) 50%, #f0b323 50%); }
+/* /onward centered on tablets too (Matt, 2026-12-15): phones and tablets up to 1180px wide. */
+@media (max-width: 1180px) {
+  .ow-page { text-align: center; }
+  .ow-page .hero-grid { grid-template-columns: 1fr; gap: 24px; }
+  .ow-lockup { order: -1; justify-content: center; }
+  .ow-page .lead { margin-left: auto; margin-right: auto; }
+  .ow-page .btn-row { justify-content: center; }
+  .ow-tool { grid-template-columns: 1fr; gap: 24px; max-width: 46rem; margin-left: auto; margin-right: auto; }
+  .ow-head { flex-direction: column; align-items: center; gap: 8px; }
+  .ow-badge { margin-left: 0; }
+  .ow-items li { padding-left: 0; }
+  .ow-items li::before { position: static; display: inline-block; margin-right: 8px; vertical-align: 1px; }
+  .ow-qs li { padding: 52px 18px 18px; }
+  .ow-qs li::before { left: 50%; transform: translateX(-50%); top: 12px; }
+  .ow-page .qa summary, .ow-page .qa-a { text-align: left; }
+}
+@media (max-width: 1180px) and (min-width: 641px) {
+  .ow-stuck { display: flex; flex-wrap: wrap; justify-content: center; }
+  .ow-stuck .card { flex: 0 1 calc((100% - 32px) / 3); min-width: 200px; }
+}
