@@ -74,6 +74,7 @@ export const onwardPage = (site, link) => {
     title: 'Onward: What Comes After Your First Working Genius Session | No Alumni and Maple Creek Advisors',
     description: 'You have seen The 6 Types of Working Genius. Here is how teams go deeper with No Alumni and Maple Creek Advisors, from first insight to lasting change.',
     body: `
+<div class="ow-page">
 <section class="hero ow-hero">
   <div class="wrap hero-grid">
     <div>
@@ -166,6 +167,7 @@ ${faqSection(ONWARD_FAQ, 'Questions about what comes next')}
     </div>
   </div>
 </section>
+</div>
 `,
   };
 };

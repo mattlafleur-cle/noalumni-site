@@ -574,3 +574,32 @@ select { font: inherit; }
 .ow-stage.ow-both.ow-here { background-image: linear-gradient(90deg, var(--orange), #f0b323), linear-gradient(180deg, rgba(227, 104, 59, 0.14), var(--panel-2) 60%); background-size: 100% 5px, 100% 100%; }
 .ow-items a { color: var(--text); text-decoration-color: #f0b323; }
 .ow-items a:hover { color: #fff; }
+
+/* /onward spacing and mobile centering (Matt, 2026-12-15): tighter sections, centered text on phones. */
+.ow-page .section { padding: 48px 0; }
+.ow-page .section-tight { padding: 28px 0 48px; }
+.ow-page .hero { padding: 56px 0 40px; }
+.ow-page .faq .wrap > h2 { margin-bottom: 8px; }
+.ow-page .grid-gap { margin-top: 16px; margin-bottom: 0; }
+.ow-page .lead { margin-bottom: 0; }
+.ow-page .hero .lead { margin-bottom: 22px; }
+.ow-path { margin-top: 22px; }
+@media (max-width: 640px) {
+  .ow-page .section { padding: 34px 0; }
+  .ow-page .section-tight { padding: 20px 0 34px; }
+  .ow-page .hero { padding: 28px 0 28px; }
+  .ow-page .hero-grid { gap: 20px; }
+  .ow-page { text-align: center; }
+  .ow-page .lead { margin-left: auto; margin-right: auto; }
+  .ow-page .btn-row { justify-content: center; }
+  .ow-lockup { justify-content: center; }
+  .ow-head { flex-direction: column; align-items: center; gap: 8px; }
+  .ow-badge { margin-left: 0; }
+  .ow-items li { padding-left: 0; }
+  .ow-items li::before { position: static; display: inline-block; margin-right: 8px; vertical-align: 1px; }
+  .ow-qs li { padding: 52px 18px 18px; }
+  .ow-qs li::before { left: 50%; transform: translateX(-50%); top: 12px; }
+  .ow-stuck .card, .ow-stage { text-align: center; }
+  .ow-page .qa summary { text-align: left; }
+  .ow-page .qa-a { text-align: left; }
+}
