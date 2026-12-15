@@ -32,6 +32,9 @@ export default {
   booking: {
     call: 'https://fantastical.app/mattlafleur/new-game-readiness-assessment', // "Schedule a quick call" on the Wix home page
     intro: 'https://fantastical.app/mattlafleur/no-alumni-intro', // the Wix /book-online page forwards here
+    // /onward "Book a next-steps conversation" button. Matt is building a dedicated Cal.com event (2026-12-15);
+    // paste its link here. Until then the button uses the call link above.
+    onward: '',
   },
 
   contact: {
