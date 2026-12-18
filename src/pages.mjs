@@ -3,6 +3,7 @@
 import { esc, faqSection, siteUrl, areaServed, ver, noSlot } from './layout.mjs';
 import { onwardPage } from './onward.mjs';
 import { growthPages, TYPES, INDUSTRIES, podcastPage, mapleCreekPage, mapleWgPage } from './growth.mjs';
+import { conciergeCasePage, caseCard } from './case-studies.mjs';
 import { reviews, trustpilot, clients, surveyStats, surveyQuotes, featuredQuotes, namedQuotes } from './reviews.mjs';
 
 const typesList = [
@@ -630,6 +631,7 @@ ${clients.length ? `<section class="section-tight" aria-labelledby="clients-h"><
     ${quoteStrip([reviews[2], reviews[3], reviews[7]])}
   </div>
 </section>
+${caseCard(link)}
 <section class="section" aria-labelledby="named-h">
   <div class="wrap">
     <p class="eyebrow">From a recent workshop</p>
@@ -698,5 +700,5 @@ ${ctaBand(site, link, 'Want results like these?', 'Start with a short conversati
 `,
   };
 
-  return [home, whatWeOffer, workingGenius, ourWork, whoWeAre, contact, shop, calculator, ...growthPages(site, link), podcastPage(site, link, team), mapleCreekPage(site, link, team), mapleWgPage(site, link, team), onwardPage(site, link), notFound];
+  return [home, whatWeOffer, workingGenius, ourWork, conciergeCasePage(site, link), whoWeAre, contact, shop, calculator, ...growthPages(site, link), podcastPage(site, link, team), mapleCreekPage(site, link, team), mapleWgPage(site, link, team), onwardPage(site, link), notFound];
 }

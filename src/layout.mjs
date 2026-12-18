@@ -112,6 +112,7 @@ export function pageShell({ site, link, page, body, graph = [] }) {
   const shareImage = abs(site, `/assets/${page.ogImage || 'og-image.jpg'}`);
   const crumbs = [{ name: 'Home', path: '/' }]
     .concat(page.path.startsWith('/working-genius/') && page.path !== '/working-genius/' ? [{ name: 'Working Genius', path: '/working-genius/' }] : [])
+    .concat(page.parent ? [page.parent] : [])
     .concat(page.path === '/' || page.path === '/404' ? [] : [{ name: page.crumb || page.title.split(' | ')[0], path: page.path }]);
   const ld = {
     '@context': 'https://schema.org',
