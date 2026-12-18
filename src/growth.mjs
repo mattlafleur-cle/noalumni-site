@@ -305,7 +305,7 @@ const speakingPage = (site, link) => ({
     <ul class="stats stats-stack">
       <li><strong>${clients.length}+</strong><span>organizations, from trades and healthcare to real estate, transportation, and education</span></li>
       <li><strong>${trustpilot.score} / 5</strong><span>on Trustpilot</span></li>
-      <li><strong>${surveyStats.pctFiveLabel}</strong><span>of participants at our two most recent events rated their session 5 out of 5</span></li>
+      <li><strong>${surveyStats.pctFiveLabel}</strong><span>of participants at two recent events rated their session 5 out of 5</span></li>
     </ul>
     </div>
   </div>
@@ -776,7 +776,7 @@ const MAPLE_WG_FAQ = [
   ['Can you train our own people to use Working Genius?', 'Yes. Beyond facilitating sessions, we train leaders and team members to use Working Genius on their own: reading results, using the team map in meetings and hiring, and keeping the language alive after we leave.'],
   ['What is the difference between a No Alumni session and a Maple Creek Advisors engagement?', 'No Alumni brings Working Genius to keynotes, workshops, and team sessions for associations, companies, and schools. Maple Creek Advisors builds it into ongoing coaching and advisory work with owner-led businesses, so the team map shapes roles, hiring, and how the leadership team runs.'],
   ['What does a Working Genius engagement include?', 'Every engagement is custom. Most include a planning conversation, the Working Genius assessment and individual reports for each participant, a team map, a facilitated session, and a follow-up so the changes hold.'],
-  ['How have participants rated the sessions?', `In anonymous surveys from our two most recent events, ${surveyStats.pctFiveLabel.toLowerCase()} of participants rated their session 5 out of 5 for usefulness, the average was ${surveyStats.average} out of 5, and every rating was a 4 or 5.`],
+  ['How have participants rated the sessions?', `In anonymous surveys from two recent events, ${surveyStats.pctFiveLabel.toLowerCase()} of participants rated their session 5 out of 5 for usefulness, the average was ${surveyStats.average} out of 5, and every rating was a 4 or 5.`],
 ];
 const MAPLE_WG_TRAIL = [
   ['2023', 'No Alumni is established', 'A Northeast Ohio company and movement built on respect for every path to success.'],
@@ -868,7 +868,7 @@ export const mapleWgPage = (site, link, team) => {
     <div class="featured">
       ${quotes.join('\n      ')}
     </div>
-    <p class="muted small-note">Survey figures and quotes come from anonymous post-session surveys at our two most recent events (${surveyStats.asOf}). <a href="${link('/our-work/')}">See all reviews and results</a>.</p>
+    <p class="muted small-note">Survey figures and quotes come from anonymous post-session surveys at two recent events (${surveyStats.asOf}). <a href="${link('/our-work/')}">See all reviews and results</a>.</p>
   </div>
 </section>
 <section class="section section-alt">

@@ -626,3 +626,14 @@ select { font: inherit; }
   .ow-stuck { display: flex; flex-wrap: wrap; justify-content: center; }
   .ow-stuck .card { flex: 0 1 calc((100% - 32px) / 3); min-width: 200px; }
 }
+
+/* Named workshop quote (/our-work/) */
+.nq { margin: 8px 0 0; padding: 36px 40px; border-radius: 22px; background: var(--panel-2); border: 1px solid var(--line); border-top: 5px solid var(--green); max-width: 960px; }
+.nq blockquote { margin: 0 0 20px; }
+.nq blockquote p { margin: 0 0 14px; font-size: 1.3rem; font-weight: 700; line-height: 1.5; color: var(--text); }
+.nq blockquote p:last-child { margin-bottom: 0; color: var(--orange); }
+.nq figcaption { display: flex; flex-direction: column; gap: 4px; }
+.nq figcaption strong { color: var(--green-text); font-size: 1rem; letter-spacing: 0.02em; }
+.nq figcaption span { color: var(--muted); font-size: 0.9rem; }
+.nq .nq-ctx { font-size: 0.85rem; }
+@media (max-width: 640px) { .nq { padding: 26px 22px; } .nq blockquote p { font-size: 1.1rem; } }

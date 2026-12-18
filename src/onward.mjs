@@ -151,7 +151,7 @@ export const onwardPage = (site, link) => {
     <div class="featured">
       ${proof.map(quote).join('\n      ')}
     </div>
-    <p class="muted small-note">Figures and quotes come from anonymous post-session surveys at our two most recent events (${surveyStats.asOf}).</p>
+    <p class="muted small-note">Figures and quotes come from anonymous post-session surveys at two recent events (${surveyStats.asOf}).</p>
   </div>
 </section>
 ${faqSection(ONWARD_FAQ, 'Questions about what comes next')}

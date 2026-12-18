@@ -170,3 +170,19 @@ export const surveyQuotes = [
   { text: 'Focusing on where my talents are in relation to the team', who: jma },
   { text: 'We want to do WG for all of our teammates', who: ppa },
 ];
+
+// Named workshop quotes, used with the person's written permission (Matt, 2026-12-18). Word for word.
+// Liz Walton: LinkedIn post after the December 15, 2026 Working Genius workshop in Cuyahoga Falls,
+// sponsored by No Alumni and Maple Creek Advisors for interested Greater Akron Chamber members.
+// Title kept generic at Matt's request.
+export const namedQuotes = [
+  {
+    paras: [
+      'While traditional DiSC assessments provide valuable insight into behavioral tendencies and communication styles, I found the Working Genius model considerably less cumbersome and more actionable in understanding how individuals contribute to the actual progression of work.',
+      'It shifts the conversation from who people are to how people naturally contribute.',
+    ],
+    name: 'Liz Walton, MS',
+    role: 'Safety Consultant',
+    context: 'Working Genius workshop for Greater Akron Chamber members, sponsored by No Alumni and Maple Creek Advisors, Cuyahoga Falls, December 2026',
+  },
+];
